@@ -139,14 +139,15 @@
 <br />
 
 <h2 align="center">04 / ACTIVITY TELEMETRY</h2>
+
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Smrbruh&bg_color=0B1024&color=B8C4E9&line=9B84FF&point=6CE2F5&area=true&area_color=5959A9&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Smrbruh&bg_color=0B1024&color=B8C4E9&line=9B84FF&point=6CE2F5&area=true&area_color=5959A9&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub contribution activity graph" width="100%" />
 </p>
+
 <p align="center">
   <a href="https://github.com/Smrbruh?tab=repositories"><img src="https://img.shields.io/badge/READ_THE_CODE-1A2342?style=for-the-badge&labelColor=11172A&logo=github&logoColor=FFFFFF" alt="Read my code on GitHub" /></a>
   <a href="https://github.com/Smrbruh?tab=stars"><img src="https://img.shields.io/badge/EXPLORE_MY_STARS-1A2342?style=for-the-badge&labelColor=11172A&logo=githubsponsors&logoColor=FFFFFF" alt="Explore my starred repositories" /></a>
 </p>
-
 ---
 
 <p align="center"><b>Build with intention. Measure the result. Leave the evidence.</b></p>
