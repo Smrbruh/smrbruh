@@ -120,7 +120,7 @@
     <td align="center"><a href="https://github.com/Smrbruh/Discrete-Mathematics-Lecture-Notes-and-Problem-Solving-Weeks-1-10-/stargazers"><img src="https://img.shields.io/github/stars/Smrbruh/Discrete-Mathematics-Lecture-Notes-and-Problem-Solving-Weeks-1-10-?style=flat-square&color=F2C77D&label=stars" alt="Stars for Discrete Mathematics Notes" /></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/Smrbruh/Calculus-1-Lecture-Notes"><b>Calculus I Lecture Notes</b></a></td>
+    <td><a href="https://github.com/Smrbruh/Calculus-1-Lecture-Notes"><b>Calculus Lecture Notes</b></a></td>
     <td>10 weeks of LaTeX/PDF notes: limits, differentiation, integration and applications.</td>
     <td align="center"><a href="https://github.com/Smrbruh/Calculus-1-Lecture-Notes/stargazers"><img src="https://img.shields.io/github/stars/Smrbruh/Calculus-1-Lecture-Notes?style=flat-square&color=F2C77D&label=stars" alt="Stars for Calculus I Lecture Notes" /></a></td>
   </tr>
